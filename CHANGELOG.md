@@ -2,6 +2,32 @@
 
 Official release notes and updates for **BibleCaster Desktop**.
 
+## v1.0.0-beta.6 — 2026-12-25 (BETA)
+**BibleCaster 1.0.0-beta.6 - Presentations Theme Studio, Isolated Information Browser & Security Hardening**
+
+Adds separate Scripture vs. Notes/Presentations Theme Studio with Sermon Studio graphics, isolated native Information Browser, localized scripture book references, exact broadcast/email feature deep links, All-Pages Guided Tour v2, and native Tauri capability & updater security hardening.
+
+### What’s New
+- Separate Scripture and Notes/Presentations Theme Studio with built-in Sermon Studio default background graphics and granular booth lock controls
+- Native isolated multi-webview Information Browser for card adverts and linked ministry resources
+- Exact in-app deep linking from Broadcasts & Update Emails straight to Presentations Theme Studio, Output Routing, Audio Sources, AI Settings, and Connection Locks
+- All-Pages Guided Tour Hub with Section/Group vs. Per-Button descriptions across every console
+
+### Improvements
+- Preserved canonical scripture lookup while rendering localized book names cleanly across all projection outputs
+- Eliminated duplicate list pointers on projected sermon slides for uniform Pulpit formatting
+- HD video & multi-slide In-App Broadcast showcase modal support
+
+### Bug Fixes
+- Fixed missing default graphics in BibleCaster Presentations studio
+- Fixed tour card overlap and prevented scroll hijacking inside embedded demo frames
+
+### Security & Reliability
+- Restricted Tauri 2 capability grants explicitly to trusted internal webviews (isolating external information-content child webviews from app IPC)
+- Enforced HTTPS-only redirect protocol policies (--proto =https --proto-redir =https) and trusted release host allowlists on desktop update downloads
+
+---
+
 ## v1.0.0-beta.5 — 2026-12-12 (BETA)
 **BibleCaster 1.0.0-beta.2 — Native AudioBridge LAN, NDI® 6 Audio & Live Synced Help**
 
