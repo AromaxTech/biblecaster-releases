@@ -22,10 +22,6 @@ Adds separate Scripture vs. Notes/Presentations Theme Studio with Sermon Studio 
 - Fixed missing default graphics in BibleCaster Presentations studio
 - Fixed tour card overlap and prevented scroll hijacking inside embedded demo frames
 
-### Security & Reliability
-- Restricted Tauri 2 capability grants explicitly to trusted internal webviews (isolating external information-content child webviews from app IPC)
-- Enforced HTTPS-only redirect protocol policies (--proto =https --proto-redir =https) and trusted release host allowlists on desktop update downloads
-
 ---
 
 ## v1.0.0-beta.5 — 2026-12-12 (BETA)
